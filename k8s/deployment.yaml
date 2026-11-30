@@ -63,9 +63,9 @@ spec:
       containers:
         - name: simtag
           # Image hasil build lokal (kind load docker-image ...) atau pull registry.
-          # Build:  docker build -t dickysuryaaa/simtag:1.0.0 .
-          # Muat :  kind load docker-image dickysuryaaa/simtag:1.0.0 --name simtag-cluster
-          image: dickysuryaaa/simtag:1.0.0
+          # Build:  docker build -t xphirrrr/simtag:1.0.0 .
+          # Muat :  kind load docker-image xphirrrr/simtag:1.0.0 --name simtag-cluster
+          image: xphirrrr/simtag:1.0.0
           imagePullPolicy: IfNotPresent
           ports:
             - name: http

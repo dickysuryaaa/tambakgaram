@@ -29,9 +29,9 @@ Variabel kontrol (WAJIB sama di semua run):
 
 ```bash
 # 1. Build & muat image ke Kind
-docker build -t dickysuryaaa/simtag:1.0.0 .
-kind load docker-image dickysuryaaa/simtag:1.0.0 --name simtag
-#   (atau: docker push dickysuryaaa/simtag:1.0.0 lalu kubelet menarik sendiri)
+docker build -t xphirrrr/simtag:1.0.0 .
+kind load docker-image xphirrrr/simtag:1.0.0 --name simtag
+#   (atau: docker push xphirrrr/simtag:1.0.0 lalu kubelet menarik sendiri)
 
 # 2. Buat cluster + deploy
 kind create cluster --config k8s/kind-config.yaml
